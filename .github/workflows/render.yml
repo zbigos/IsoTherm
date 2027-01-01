@@ -16,7 +16,7 @@ permissions:
   pull-requests: write
 
 concurrency:
-  group: render-${{ github.head_ref || github.ref_name }}
+  group: render-${{ github.event_name }}-${{ github.head_ref || github.ref_name }}   # a PR opening must not cancel its push
   cancel-in-progress: true
 
 env:
