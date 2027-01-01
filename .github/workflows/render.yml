@@ -1,0 +1,129 @@
+# Draws the boards from three sides on every push, from hw/IsoTherm.kicad_pcb (after klein-star-ein's).
+# The pictures are attached to the run. Those of main go to the branch "renders", which holds only the latest
+# ones. Those of a branch with an open pull request go to "renders-<branch>" and into the PR's description,
+# between the two marker comments, so the description always shows the branch's latest board.
+name: Render
+
+on:
+  push:
+    branches: ["**", "!renders", "!renders-*"]
+  pull_request:
+    types: [opened, reopened]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: render-${{ github.head_ref || github.ref_name }}
+  cancel-in-progress: true
+
+env:
+  BOARD: hw/IsoTherm.kicad_pcb
+  KICAD: kicad/kicad:10.0
+  BRANCH: ${{ github.head_ref || github.ref_name }}
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+
+      - name: Look for the board
+        id: board
+        run: |
+          if [ -f "$BOARD" ]; then echo "found=yes" >> "$GITHUB_OUTPUT"
+          else echo "No \`$BOARD\` in this push, so there is nothing to draw yet." >> "$GITHUB_STEP_SUMMARY"; fi
+
+      # only the models that the board uses, from gigalib and, for the other parts, from KiCad's own library;
+      # the project's own are in hw/lib/3d
+      - name: Fetch the 3D models
+        if: steps.board.outputs.found
+        run: |
+          fetch() {  # name, repository, variable in the model paths
+            git clone -q --depth 1 --filter=blob:none --no-checkout "$2" "$RUNNER_TEMP/$1"
+            cd "$RUNNER_TEMP/$1"
+            grep -oP "\(model \"\\$\{$3\}\K/[^\"]+" "$GITHUB_WORKSPACE/$BOARD" | sort -u > "../$1.models"
+            git sparse-checkout set --no-cone --stdin < "../$1.models"
+            git checkout -q
+            while read -r model; do
+              [ -f ".$model" ] || echo "::warning::$1 has no model $model"
+            done < "../$1.models"
+          }
+          fetch gigalib https://github.com/zbigos/kicad-gigalib GIGALIB_DIR
+          fetch kicad https://gitlab.com/kicad/libraries/kicad-packages3D KICAD10_3DMODEL_DIR
+
+      - name: Draw
+        if: steps.board.outputs.found
+        run: |
+          mkdir -m 777 pictures
+          draw() {
+            docker run --rm -u root -e GIGALIB_DIR=/gigalib -e KICAD10_3DMODEL_DIR=/kicad3d \
+              -v "$RUNNER_TEMP/gigalib:/gigalib:ro" -v "$RUNNER_TEMP/kicad:/kicad3d:ro" -v "$PWD:/board" -w /board "$KICAD" \
+              kicad-cli pcb render --quality high --background opaque --width 2400 --height 1200 "${@:2}" -o "pictures/$1.png" "$BOARD"
+          }
+          draw top --side top
+          draw bottom --side bottom
+          draw angled --side top --perspective --zoom 0.8 --rotate "-45,0,30"
+
+      - uses: actions/upload-artifact@v6
+        if: steps.board.outputs.found
+        with:
+          name: board
+          path: pictures/
+
+      # main: "renders"; a branch with an open pull request: "renders-<branch>", and the PR's description
+      - name: Publish
+        if: steps.board.outputs.found
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$BRANCH" = main ]; then target=renders; pr=
+          else
+            pr=$(gh api "repos/$GITHUB_REPOSITORY/pulls?state=open&head=${GITHUB_REPOSITORY%%/*}:$BRANCH" --jq '.[0].number // empty')
+            [ -n "$pr" ] || { echo "No open pull request for $BRANCH: pictures are only attached to the run." >> "$GITHUB_STEP_SUMMARY"; exit 0; }
+            target="renders-$BRANCH"
+          fi
+          cd pictures
+          git init -q -b "$target"
+          git add -- *.png
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "Board at ${GITHUB_SHA::7}"
+          git push -qf "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "$target"
+          sha=$(git rev-parse HEAD)
+          {
+            echo "<!-- renders -->"
+            echo "### Board at ${GITHUB_SHA::7}"
+            for side in top bottom angled; do
+              echo "![$side](https://github.com/$GITHUB_REPOSITORY/blob/$sha/$side.png?raw=true)"
+            done
+            echo "<!-- /renders -->"
+          } > ../renders.md
+          cat ../renders.md >> "$GITHUB_STEP_SUMMARY"
+          [ -n "$pr" ] || exit 0
+          gh api "repos/$GITHUB_REPOSITORY/pulls/$pr" --jq '.body // ""' > ../body.md
+          python3 - ../body.md ../renders.md <<'EOF'
+          import re, sys
+          body, block = (open(p).read() for p in sys.argv[1:])
+          marked = re.compile(r"<!-- renders -->.*?<!-- /renders -->", re.S)
+          body = marked.sub(lambda _: block.strip(), body) if marked.search(body) else body.rstrip() + "\n\n" + block
+          open(sys.argv[1], "w").write(body)
+          EOF
+          gh api -X PATCH "repos/$GITHUB_REPOSITORY/pulls/$pr" -F body=@../body.md --silent
+
+      # drop the pictures of a branch whose pull request is closed
+      - name: Clean up
+        if: github.event_name == 'push' && env.BRANCH == 'main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          open=$(gh api "repos/$GITHUB_REPOSITORY/pulls?state=open&per_page=100" --jq '.[].head.ref')
+          for ref in $(gh api "repos/$GITHUB_REPOSITORY/git/matching-refs/heads/renders-" --jq '.[].ref'); do
+            branch=${ref#refs/heads/renders-}
+            grep -qxF "$branch" <<< "$open" || gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/$ref" --silent
+          done
