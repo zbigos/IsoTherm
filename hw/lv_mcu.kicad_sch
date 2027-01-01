@@ -10108,6 +10108,347 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Panasonic_ERJ_0603:ERJ3EKF4700V"
+		(pin_numbers hide)
+		(pin_names (offset 0.254) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "R"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "ERJ3EKF4700V"
+			(at 0 1.905 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Panasonic_Resistors:R_Panasonic_ERJ-0603"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C304.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "470Ohm 1% 0603 precision thick film resistor, 0.1W, TCR ±100 ppm/K, ERJ-3EK, 1.6x0.8x0.45 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "470 1% 0.1W"
+			(at 0 -1.905 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "ki_keywords" "R res resistor Panasonic ERJ-3EK Automotive AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_fp_filters" "R_Panasonic_*"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Panasonic"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "ERJ3EKF4700V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Resistance" "470Ohm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Power" "0.1W"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "TCR" "±100 ppm/K"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "75 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Case" "0603 (1608)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "Grade 0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "ERJ3EKF4700V_0_1"
+			(rectangle (start -1.778 -0.762) (end 1.778 0.762)
+				(stroke (width 0.2032) (type default)) (fill (type none)))
+		)
+		(symbol "ERJ3EKF4700V_1_1"
+			(pin passive line (at -2.54 0 0) (length 0.762)
+				(name "~" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 2.54 0 180) (length 0.762)
+				(name "~" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+		)
+	)
+		(symbol "Wurth_LED:150060RS75000"
+		(pin_numbers hide)
+		(pin_names (offset 0.254) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "D"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "150060RS75000"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Wurth_LEDs:D_Wurth_0603_Red"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/150060RS75000.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Red LED 0603, 625 nm, 250 mcd typ at 20 mA, Vf 2.0 V, WL-SMCW water clear, 1.6x0.8x0.7 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Red 625nm 250mcd"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "ki_keywords" "D LED diode Wurth Red 0603 WL-SMCW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_fp_filters" "D_Wurth_*"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "150060RS75000"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "WL-SMCW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Colour" "Red"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Dominant wavelength" "625 nm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Peak wavelength" "630 nm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spectral bandwidth" "15 nm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Luminous intensity" "250 mcd typ, 120 mcd min (20 mA)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Forward voltage" "2.0 V typ, 2.4 V max (20 mA)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Forward current max" "30 mA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Peak current max" "100 mA (1/10 duty, 1 kHz)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Reverse voltage max" "5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Power max" "72 mW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Viewing angle" "140 deg"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD (HBM)" "2000 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Chip" "AlInGaP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Case" "0603 (1608)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "150060RS75000_0_1"
+			(polyline (pts (xy -0.762 -1.016) (xy -0.762 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.762 -1.016) (xy -0.762 0) (xy 0.762 1.016) (xy 0.762 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy 0 1.27) (xy -1.016 2.286))
+				(stroke (width 0.15) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.778) (xy -1.016 2.286) (xy -0.508 2.286))
+				(stroke (width 0.15) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.27 1.27) (xy 0.254 2.286))
+				(stroke (width 0.15) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.254 1.778) (xy 0.254 2.286) (xy 0.762 2.286))
+				(stroke (width 0.15) (type default)) (fill (type none)))
+		)
+		(symbol "150060RS75000_1_1"
+			(pin passive line (at -2.54 0 0) (length 1.27)
+				(name "K" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 2.54 0 180) (length 1.27)
+				(name "A" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+		)
+	)
+		(symbol "Connector:TestPoint"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.762)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "TP"
+			(at 0 6.858 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "test point tp"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Pin* Test*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "TestPoint_0_1"
+			(circle
+				(center 0 3.302)
+				(radius 0.762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "TestPoint_1_1"
+			(pin passive line
+				(at 0 0 90)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	)
 	(text "EN follows +4V\nLoss at 0.07 A: (4.12 - 3.3) V x 0.07 A + 4.12 V x 2 mA = 0.0656 W\nRthJA needed: below 1.52e+03 C/W for Tj 125 C at 25 C ambient\nRthJA SOT-23-5: 187.1 C/W (datasheet), Tj 37 C"
 		(exclude_from_sim no)
@@ -10161,12 +10502,6 @@
 		(uuid "0c60cc7c-47a8-549f-b745-333fffccbcf8")
 	)
 	(junction
-		(at 182.88 87.63)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0f234399-8acd-4d14-92c4-f4efd5a82942")
-	)
-	(junction
 		(at 158.75 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10195,12 +10530,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "45717cf2-4540-427f-8433-1c86255d0d20")
-	)
-	(junction
-		(at 184.15 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "60510252-d5c3-467a-a74a-9e4e9c39f0e1")
 	)
 	(junction
 		(at 55.88 24.13)
@@ -10395,16 +10724,8 @@
 		(uuid "48d26586-cce5-55d6-8cf3-bbd49aa0102f")
 	)
 	(no_connect
-		(at 92.71 128.27)
-		(uuid "63b681b4-ecce-5311-9257-7ab49771abc2")
-	)
-	(no_connect
 		(at 92.71 123.19)
 		(uuid "732ade3b-c069-52f8-ab41-9494810d7f9d")
-	)
-	(no_connect
-		(at 128.27 118.11)
-		(uuid "764f0179-286c-5e59-94b8-a6387b2a146d")
 	)
 	(no_connect
 		(at 128.27 100.33)
@@ -10592,16 +10913,6 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 109.22) (xy 193.04 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "11559935-5d70-4894-85df-faf3cc403d0e")
-	)
-	(wire
-		(pts
 			(xy 128.27 133.35) (xy 151.13 133.35)
 		)
 		(stroke
@@ -10629,16 +10940,6 @@
 			(type default)
 		)
 		(uuid "159e49e0-6c6b-527b-99a1-c0e340ad0ea7")
-	)
-	(wire
-		(pts
-			(xy 203.2 101.6) (xy 204.47 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "161536a5-11a9-476c-90d2-22c7398ab162")
 	)
 	(wire
 		(pts
@@ -10942,16 +11243,6 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 101.6) (xy 184.15 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4790e622-823f-42b2-875d-b46d9440f575")
-	)
-	(wire
-		(pts
 			(xy 189.23 29.21) (xy 189.23 31.75)
 		)
 		(stroke
@@ -11029,16 +11320,6 @@
 			(type default)
 		)
 		(uuid "50abe388-fbf2-43dd-80f9-5f8cf309f092")
-	)
-	(wire
-		(pts
-			(xy 182.88 87.63) (xy 193.04 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "51e58fd9-e6f5-493e-888b-36ea724a77ba")
 	)
 	(wire
 		(pts
@@ -11122,16 +11403,6 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 38.1) (xy 234.95 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "60d290ed-050c-4bd1-a3e5-4c2cab3e4b8d")
-	)
-	(wire
-		(pts
 			(xy 86.36 105.41) (xy 92.71 105.41)
 		)
 		(stroke
@@ -11149,16 +11420,6 @@
 			(type default)
 		)
 		(uuid "63c97ae4-c7ad-5ac9-9aa2-728eca3f8bc4")
-	)
-	(wire
-		(pts
-			(xy 182.88 87.63) (xy 182.88 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "644d6016-dabe-4c06-8f10-e9433ce23068")
 	)
 	(wire
 		(pts
@@ -11199,16 +11460,6 @@
 			(type default)
 		)
 		(uuid "6a78876f-f0fe-4186-8c9c-61dda46885ea")
-	)
-	(wire
-		(pts
-			(xy 184.15 101.6) (xy 184.15 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6c7ba605-1e7d-45cf-a369-a30dda5fac52")
 	)
 	(wire
 		(pts
@@ -11349,16 +11600,6 @@
 			(type default)
 		)
 		(uuid "82fecab1-9f4f-5f12-88b9-746c56928611")
-	)
-	(wire
-		(pts
-			(xy 193.04 87.63) (xy 193.04 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "83e5b37e-f4e4-436e-9a39-d6e15c7b7cf5")
 	)
 	(wire
 		(pts
@@ -11512,16 +11753,6 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 109.22) (xy 184.15 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9cadaed3-d7b1-489c-8bde-e50da623a4b4")
-	)
-	(wire
-		(pts
 			(xy 106.68 24.13) (xy 111.76 24.13)
 		)
 		(stroke
@@ -11539,16 +11770,6 @@
 			(type default)
 		)
 		(uuid "a2dcc20b-9767-4b96-86f6-feb6eb09a20c")
-	)
-	(wire
-		(pts
-			(xy 222.25 101.6) (xy 224.79 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a4927263-9ca2-4a19-971c-1f7216aa922c")
 	)
 	(wire
 		(pts
@@ -11722,16 +11943,6 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 87.63) (xy 182.88 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c34ee4db-550d-49a1-b015-efb8e0a4a8dd")
-	)
-	(wire
-		(pts
 			(xy 135.89 31.75) (xy 135.89 33.02)
 		)
 		(stroke
@@ -11832,16 +12043,6 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 95.25) (xy 182.88 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d2da637d-d7f4-4f37-8485-67788e7e3619")
-	)
-	(wire
-		(pts
 			(xy 81.28 100.33) (xy 77.47 100.33)
 		)
 		(stroke
@@ -11849,16 +12050,6 @@
 			(type default)
 		)
 		(uuid "d2e74eae-b298-4de8-8836-6ba409b5af56")
-	)
-	(wire
-		(pts
-			(xy 209.55 101.6) (xy 214.63 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d3ba93bb-c297-4198-88d8-e74733c3df86")
 	)
 	(wire
 		(pts
@@ -12182,16 +12373,6 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 101.6) (xy 185.42 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f33906f4-9c0d-49a3-bdfc-1fc46e5d1292")
-	)
-	(wire
-		(pts
 			(xy 55.88 21.59) (xy 55.88 24.13)
 		)
 		(stroke
@@ -12369,16 +12550,6 @@
 			(justify left bottom)
 		)
 		(uuid "83d7d637-59f5-5646-91de-e082b729e75d")
-	)
-	(label "T1_PRI"
-		(at 210.82 101.6 0)
-		(effects
-			(font
-				(size 0.635 0.635)
-			)
-			(justify left bottom)
-		)
-		(uuid "9692c83e-c3b4-4833-8d79-58132445e6f6")
 	)
 	(label "J201_12V"
 		(at 41.28 24.13 0)
@@ -12594,28 +12765,6 @@
 		(uuid "870044d0-c995-49a5-886b-487964950661")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 234.95 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "COIL_DRV"
-		(shape input)
-		(at 180.34 101.6 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "97e4bbba-f949-41d6-b553-ada0c9f4a9df")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 180.34 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13192,198 +13341,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Panasonic_ERJ_0603:ERJ3EKF1002V")
-		(at 184.15 106.68 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0aff8926-b34d-4548-b24e-9372f8d1ba1a")
-		(property "Reference" "R19"
-			(at 182.15 105.41 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "ERJ3EKF1002V"
-			(at 184.15 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Panasonic_Resistors:R_Panasonic_ERJ-0603"
-			(at 184.15 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C304.pdf"
-			(at 184.15 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10kOhm 1% 0603 precision thick film resistor, 0.1W, TCR ±100 ppm/K, ERJ-3EK, 1.6x0.8x0.45 mm"
-			(at 184.15 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Spec" "10k"
-			(at 182.15 107.95 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacturer" "Panasonic"
-			(at 184.15 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "ERJ3EKF1002V"
-			(at 184.15 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Resistance" "10kOhm"
-			(at 184.15 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 184.15 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power" "0.1W"
-			(at 184.15 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "TCR" "±100 ppm/K"
-			(at 184.15 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "75 V"
-			(at 184.15 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Case" "0603 (1608)"
-			(at 184.15 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "AEC-Q200" "Grade 0"
-			(at 184.15 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "eee4dfd4-773c-4834-921c-38a523c97a6f")
-		)
-		(pin "2"
-			(uuid "05139ad1-a1db-4d6e-b319-41ef9df3afa6")
-		)
-		(instances
-			(project "IsoTherm"
-				(path "/574b381a-0653-545c-84b4-182533bbfcb2/9878922b-8af5-5d76-87b1-9cee81b5ca13"
-					(reference "R19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "a7_board:+3V3")
 		(at 62.23 80.01 0)
 		(unit 1)
@@ -13646,96 +13603,6 @@
 			(project "IsoTherm"
 				(path "/574b381a-0653-545c-84b4-182533bbfcb2/9878922b-8af5-5d76-87b1-9cee81b5ca13"
 					(reference "R27")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Driver_FET:MCP1416")
-		(at 193.04 101.6 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "12873d37-15db-4a02-b59a-cd944f5e7c21")
-		(property "Reference" "U9"
-			(at 195.58 113.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MCP1416T-E/OT"
-			(at 195.58 115.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 193.04 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 193.04 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 193.04 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "896d93b3-9115-4ee6-b463-7592849cd3b3")
-		)
-		(pin "2"
-			(uuid "1de6dbde-10ee-4be2-a03f-c11e74462ff3")
-		)
-		(pin "3"
-			(uuid "27ba48f3-a660-467b-80f8-557b3b20ee20")
-		)
-		(pin "4"
-			(uuid "6dbe9748-2c8d-4520-aa97-f3068e296cb3")
-		)
-		(pin "5"
-			(uuid "24df9aaa-d56d-459f-b50d-1cbf2a9e06c3")
-		)
-		(instances
-			(project "IsoTherm"
-				(path "/574b381a-0653-545c-84b4-182533bbfcb2/9878922b-8af5-5d76-87b1-9cee81b5ca13"
-					(reference "U9")
 					(unit 1)
 				)
 			)
@@ -15060,93 +14927,6 @@
 		)
 	)
 	(symbol
-		(lib_id "IsoTherm:RodTransformer")
-		(at 218.44 101.6 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "38c1b50b-9231-4c5c-87f3-7fadcd097446")
-		(property "Reference" "T1"
-			(at 218.44 95.758 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "RodTransformer_100mm"
-			(at 223.266 98.298 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "IsoTherm:RodTransformer_100mm"
-			(at 218.44 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 218.44 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 218.44 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9c0ca4bc-76d6-4e01-8da2-dd9bb846dc2b")
-		)
-		(pin "2"
-			(uuid "290dbc8e-85f5-4cfe-9851-e5e3700c5f0f")
-		)
-		(pin "4"
-			(uuid "4d4a19ea-f947-449e-b581-00744efe2b1c")
-		)
-		(pin "3"
-			(uuid "2609a78d-9e68-4a04-ba65-2334d53e1ed7")
-		)
-		(instances
-			(project "IsoTherm"
-				(path "/574b381a-0653-545c-84b4-182533bbfcb2/9878922b-8af5-5d76-87b1-9cee81b5ca13"
-					(reference "T1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "a7_board:+4V")
 		(at 158.75 29.21 0)
 		(unit 1)
@@ -15218,83 +14998,6 @@
 			(project "IsoTherm"
 				(path "/574b381a-0653-545c-84b4-182533bbfcb2/9878922b-8af5-5d76-87b1-9cee81b5ca13"
 					(reference "#PWR058")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "a7_board:GND")
-		(at 184.15 114.3 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "416e8ce9-eb3f-4efa-acb6-47085f57b4c8")
-		(property "Reference" "#PWR069"
-			(at 184.15 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 184.15 118.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 184.15 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 184.15 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 184.15 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6fa3e47d-a477-42ca-b321-ad4071e3c2e5")
-		)
-		(instances
-			(project "IsoTherm"
-				(path "/574b381a-0653-545c-84b4-182533bbfcb2/9878922b-8af5-5d76-87b1-9cee81b5ca13"
-					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -16765,83 +16468,6 @@
 			(project "IsoTherm"
 				(path "/574b381a-0653-545c-84b4-182533bbfcb2/9878922b-8af5-5d76-87b1-9cee81b5ca13"
 					(reference "#PWR049")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "a7_board:GND")
-		(at 182.88 95.25 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5fd72c61-0543-4013-a4eb-9d6e6b45c8a3")
-		(property "Reference" "#PWR073"
-			(at 182.88 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 182.88 99.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 182.88 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 182.88 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "78e19fa1-0833-468c-976b-b442e53b9108")
-		)
-		(instances
-			(project "IsoTherm"
-				(path "/574b381a-0653-545c-84b4-182533bbfcb2/9878922b-8af5-5d76-87b1-9cee81b5ca13"
-					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -19458,83 +19084,6 @@
 	)
 	(symbol
 		(lib_id "a7_board:GND")
-		(at 193.04 114.3 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8c9145ab-00ca-44ee-92a3-041771540e54")
-		(property "Reference" "#PWR075"
-			(at 193.04 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 193.04 118.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 193.04 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 193.04 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 193.04 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dd14735b-2bef-46a3-a3f1-cb0b98f1082f")
-		)
-		(instances
-			(project "IsoTherm"
-				(path "/574b381a-0653-545c-84b4-182533bbfcb2/9878922b-8af5-5d76-87b1-9cee81b5ca13"
-					(reference "#PWR075")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "a7_board:GND")
 		(at 148.59 140.97 0)
 		(unit 1)
 		(body_style 1)
@@ -20449,208 +19998,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Murata_GRM_0805:GRM219R71E105KA88D")
-		(at 182.88 91.44 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b6ba2b28-aab0-4069-985f-3a5d96674c44")
-		(property "Reference" "C34"
-			(at 184.98 91.04 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GRM219R71E105KA88D"
-			(at 182.88 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Murata_MLCC:C_Murata_0805_2012Metric_T0.85_X7R"
-			(at 182.88 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM219R71E105KA88"
-			(at 182.88 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "1uF ±10% 25 V X7R 0805 Murata GRM MLCC (general purpose), 2x1.25x0.85 mm"
-			(at 182.88 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Spec" "1uF 25V X7R"
-			(at 182.88 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Murata"
-			(at 182.88 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GRM219R71E105KA88D"
-			(at 182.88 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Capacitance" "1uF"
-			(at 184.98 92.64 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-				(justify left)
-			)
-		)
-		(property "Tolerance" "±10%"
-			(at 182.88 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "25 V"
-			(at 184.98 93.69 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-				(justify left)
-			)
-		)
-		(property "Dielectric" "X7R"
-			(at 184.98 94.74 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-				(justify left)
-			)
-		)
-		(property "Size" "0805 (2x1.25x0.85 mm)"
-			(at 182.88 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Operating temperature" "-55 to 125 C"
-			(at 182.88 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Series" "GRM (general purpose)"
-			(at 182.88 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Applications" "Consumer equipment, Industrial Equipment, Automotive infotainment/comfort equipment, Medical equipment [GHTF A/B/C] except for implant equipment"
-			(at 182.88 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "91a545e4-f790-4274-bf17-3686d1956505")
-		)
-		(pin "2"
-			(uuid "a0a4bd6f-aa1e-4f17-8d36-87d80eb5bd4a")
-		)
-		(instances
-			(project "IsoTherm"
-				(path "/574b381a-0653-545c-84b4-182533bbfcb2/9878922b-8af5-5d76-87b1-9cee81b5ca13"
-					(reference "C34")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Sensor_Temperature:TMP117xxDRV")
 		(at 44.45 158.75 0)
 		(mirror y)
@@ -21399,83 +20746,6 @@
 		)
 	)
 	(symbol
-		(lib_id "a7_board:+12V")
-		(at 182.88 86.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cb55444a-a59b-4411-8484-40a129df7cae")
-		(property "Reference" "#PWR071"
-			(at 182.88 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+12V"
-			(at 182.88 82.06 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 182.88 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 182.88 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "45fd8861-c89f-404b-9a58-63d50c0192e9")
-		)
-		(instances
-			(project "IsoTherm"
-				(path "/574b381a-0653-545c-84b4-182533bbfcb2/9878922b-8af5-5d76-87b1-9cee81b5ca13"
-					(reference "#PWR071")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "a7_board:GND")
 		(at 76.2 57.15 0)
 		(unit 1)
@@ -22059,83 +21329,6 @@
 			(project "IsoTherm"
 				(path "/574b381a-0653-545c-84b4-182533bbfcb2/9878922b-8af5-5d76-87b1-9cee81b5ca13"
 					(reference "X1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "a7_board:GND")
-		(at 224.79 101.6 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cf4fe416-73ef-4741-82ae-6f44b730eab7")
-		(property "Reference" "#PWR079"
-			(at 224.79 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 229.39 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 224.79 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 224.79 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 224.79 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "030740a4-8484-4214-a7bc-c8b0a0546905")
-		)
-		(instances
-			(project "IsoTherm"
-				(path "/574b381a-0653-545c-84b4-182533bbfcb2/9878922b-8af5-5d76-87b1-9cee81b5ca13"
-					(reference "#PWR079")
 					(unit 1)
 				)
 			)
@@ -23403,208 +22596,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Murata_GRM_0805:GRM2195C1H153JA01D")
-		(at 207.01 101.6 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "eb912f74-cba1-4113-b0c7-cb7d9d580de5")
-		(property "Reference" "C36"
-			(at 208.61 102.2 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GRM2195C1H153JA01D"
-			(at 207.01 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Murata_MLCC:C_Murata_0805_2012Metric_T0.85_C0G"
-			(at 207.01 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM2195C1H153JA01"
-			(at 207.01 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "15nF ±5% 50 V C0G 0805 Murata GRM MLCC (general purpose), 2x1.25x0.85 mm"
-			(at 207.01 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Spec" "15nF 50V C0G"
-			(at 207.01 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Murata"
-			(at 207.01 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GRM2195C1H153JA01D"
-			(at 207.01 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Capacitance" "15nF"
-			(at 205.46 102.2 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-				(justify left)
-			)
-		)
-		(property "Tolerance" "±5%"
-			(at 207.01 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "50 V"
-			(at 204.41 102.2 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-				(justify left)
-			)
-		)
-		(property "Dielectric" "C0G"
-			(at 203.36 102.2 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-				(justify left)
-			)
-		)
-		(property "Size" "0805 (2x1.25x0.85 mm)"
-			(at 207.01 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Operating temperature" "-55 to 125 C"
-			(at 207.01 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Series" "GRM (general purpose)"
-			(at 207.01 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Applications" "Consumer equipment, Industrial Equipment, Automotive infotainment/comfort equipment, Medical equipment [GHTF A/B/C] except for implant equipment"
-			(at 207.01 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "85482348-44ee-4f3d-90e6-58d4fa2f4f88")
-		)
-		(pin "2"
-			(uuid "44ab50cf-6a4d-4202-953f-025786892b20")
-		)
-		(instances
-			(project "IsoTherm"
-				(path "/574b381a-0653-545c-84b4-182533bbfcb2/9878922b-8af5-5d76-87b1-9cee81b5ca13"
-					(reference "C36")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Murata_GRM_0402:GRM155R71H104KE14D")
 		(at 76.2 34.29 270)
 		(unit 1)
@@ -24349,6 +23340,729 @@
 			(project "IsoTherm"
 				(path "/574b381a-0653-545c-84b4-182533bbfcb2/9878922b-8af5-5d76-87b1-9cee81b5ca13"
 					(reference "#FLGca02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 128.27 118.11) (xy 130.81 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29e31301-4fa2-471f-9a91-5c79265c8979")
+	)
+	(global_label "COIL_LO"
+		(shape output)
+		(at 130.81 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c45f04e9-6e1d-4a82-9897-d5c4930ba2f7")
+	)
+	(symbol
+		(lib_id "Panasonic_ERJ_0603:ERJ3EKF4700V")
+		(at 86.36 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ab99a0ff-91c7-4298-8d0e-333cd1a60a25")
+		(property "Reference" "R28"
+			(at 83.82 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ERJ3EKF4700V"
+			(at 86.36 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Panasonic_Resistors:R_Panasonic_ERJ-0603"
+			(at 86.36 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C304.pdf"
+			(at 86.36 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "470Ohm 1% 0603 precision thick film resistor, 0.1W, TCR ±100 ppm/K, ERJ-3EK, 1.6x0.8x0.45 mm"
+			(at 86.36 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Spec" "470 1% 0.1W"
+			(at 83.82 126.238 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+				(justify left)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
+			(at 86.36 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ERJ3EKF4700V"
+			(at 86.36 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "470Ohm"
+			(at 86.36 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 86.36 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "0.1W"
+			(at 86.36 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TCR" "±100 ppm/K"
+			(at 86.36 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "75 V"
+			(at 86.36 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Case" "0603 (1608)"
+			(at 86.36 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "AEC-Q200" "Grade 0"
+			(at 86.36 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ebefdb8b-c215-4d0d-a62f-5591a575ea52")
+		)
+		(pin "2"
+			(uuid "b615ec00-737e-4094-bfbe-97b65a08e384")
+		)
+		(instances
+			(project "IsoTherm"
+				(path "/574b381a-0653-545c-84b4-182533bbfcb2/9878922b-8af5-5d76-87b1-9cee81b5ca13"
+					(reference "R28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Wurth_LED:150060RS75000")
+		(at 73.66 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0307f287-ec5c-40c8-a2ce-9da66b79ae7d")
+		(property "Reference" "D8"
+			(at 71.12 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "150060RS75000"
+			(at 73.66 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Wurth_LEDs:D_Wurth_0603_Red"
+			(at 73.66 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/150060RS75000.pdf"
+			(at 73.66 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Red LED 0603, 625 nm, 250 mcd typ at 20 mA, Vf 2.0 V, WL-SMCW water clear, 1.6x0.8x0.7 mm"
+			(at 73.66 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Spec" "Red 625nm 250mcd"
+			(at 71.12 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+				(justify left)
+			)
+		)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 73.66 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "150060RS75000"
+			(at 73.66 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Series" "WL-SMCW"
+			(at 73.66 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Colour" "Red"
+			(at 73.66 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dominant wavelength" "625 nm"
+			(at 73.66 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Peak wavelength" "630 nm"
+			(at 73.66 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Spectral bandwidth" "15 nm"
+			(at 73.66 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Luminous intensity" "250 mcd typ, 120 mcd min (20 mA)"
+			(at 73.66 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Forward voltage" "2.0 V typ, 2.4 V max (20 mA)"
+			(at 73.66 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Forward current max" "30 mA"
+			(at 73.66 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Peak current max" "100 mA (1/10 duty, 1 kHz)"
+			(at 73.66 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reverse voltage max" "5 V"
+			(at 73.66 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power max" "72 mW"
+			(at 73.66 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Viewing angle" "140 deg"
+			(at 73.66 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ESD (HBM)" "2000 V"
+			(at 73.66 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Chip" "AlInGaP"
+			(at 73.66 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Case" "0603 (1608)"
+			(at 73.66 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 73.66 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "82fc7bdd-3000-4490-8ab5-b96fac703acd")
+		)
+		(pin "2"
+			(uuid "afde6774-e7d0-4d80-ad39-40546e488117")
+		)
+		(instances
+			(project "IsoTherm"
+				(path "/574b381a-0653-545c-84b4-182533bbfcb2/9878922b-8af5-5d76-87b1-9cee81b5ca13"
+					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 92.71 128.27) (xy 88.9 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f7d0efa-0b0b-42ce-a38d-513f261c616a")
+	)
+	(wire
+		(pts
+			(xy 76.2 128.27) (xy 83.82 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23ba8893-b339-415f-95c6-d5cfdab9ebaf")
+	)
+	(wire
+		(pts
+			(xy 71.12 128.27) (xy 68.58 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45befea0-f4e9-49b2-b93f-d997be8f3652")
+	)
+	(wire
+		(pts
+			(xy 68.58 128.27) (xy 68.58 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "346bb135-5653-4b6d-98cb-59057d02fd92")
+	)
+	(symbol
+		(lib_id "a7_board:GND")
+		(at 68.58 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "21940945-a761-4628-90b9-cd8b75558763")
+		(property "Reference" "#PWR096"
+			(at 68.58 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 68.58 135.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 68.58 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 68.58 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2aa52099-81f4-4235-974b-d2d0c68f570c")
+		)
+		(instances
+			(project "IsoTherm"
+				(path "/574b381a-0653-545c-84b4-182533bbfcb2/9878922b-8af5-5d76-87b1-9cee81b5ca13"
+					(reference "#PWR096")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 224.79 38.1) (xy 229.87 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "614de390-ec66-4e7d-88eb-36eb3ae0d3a5")
+	)
+	(wire
+		(pts
+			(xy 229.87 38.1) (xy 234.95 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f959f4a-c2a2-4809-8884-25042231828f")
+	)
+	(junction
+		(at 229.87 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ed93c5db-1a16-4ee1-b4a9-b2010dc8e4ae")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 229.87 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "66ea4a8d-9eef-4535-a4b1-850fb71ce21f")
+		(property "Reference" "TP1"
+			(at 231.394 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "OPT_RX"
+			(at 231.394 35.814 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm"
+			(at 229.87 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 229.87 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 229.87 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6267820d-2b7b-4370-a8c5-4bea6fa489d3")
+		)
+		(instances
+			(project "IsoTherm"
+				(path "/574b381a-0653-545c-84b4-182533bbfcb2/9878922b-8af5-5d76-87b1-9cee81b5ca13"
+					(reference "TP1")
 					(unit 1)
 				)
 			)

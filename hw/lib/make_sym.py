@@ -76,6 +76,25 @@ def typek() -> str:
             f'{g} (symbol "TypeK_Socket_1_1" {pins}))')
 
 
+def ucc27282() -> str:
+    """TI UCC27282 half-bridge gate driver, SOIC-8 (D): supply and inputs left; HO on top, then HB and HS 5.08 apart so the bootstrap capacitor spans them, then LO."""
+    left = (("1", "VDD", "power_in", 5.08), ("5", "HI", "input", 0), ("6", "LI", "input", -2.54), ("7", "VSS", "power_in", -7.62))
+    right = (("3", "HO", "output", 5.08), ("2", "HB", "passive", 2.54), ("4", "HS", "passive", -2.54), ("8", "LO", "output", -7.62))
+    pins = " ".join(
+        f'(pin {kind} line (at {x} {y} {ang}) (length 2.54) (name "{n}" (effects (font (size 1.27 1.27)))) '
+        f'(number "{num}" (effects (font (size 1.27 1.27)))))'
+        for side, x, ang in ((left, -10.16, 0), (right, 10.16, 180)) for num, n, kind, y in side)
+    g = ('(symbol "UCC27282_0_1" (rectangle (start -7.62 7.62) (end 7.62 -10.16) (stroke (width 0.254) '
+         '(type default)) (fill (type background))))')
+    return (f'(symbol "UCC27282" (pin_names (offset 0.508)) (exclude_from_sim no) (in_bom yes) (on_board yes) '
+            f'{prop("Reference", "U", (-7.62, 11.43), left=True)} {prop("Value", "UCC27282DR", (-7.62, 8.89), left=True)} '
+            f'{prop("Footprint", "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm", (0, 0), True)} '
+            f'{prop("Datasheet", "https://www.ti.com/lit/gpn/ucc27282", (0, 0), True)} '
+            f'{prop("Description", "120 V 3 A half-bridge gate driver, 5 V UVLO, input interlock, bootstrap diode, SOIC-8", (0, 0), True)} '
+            f'{prop("Manufacturer", "Texas Instruments", (0, 0), True)} {prop("MPN", "UCC27282DR", (0, 0), True)} '
+            f'{g} (symbol "UCC27282_1_1" {pins}))')
+
+
 def main() -> None:
     """Write the library."""
     opto = symbol("OptoLink", "U", "OptoLink_TSAL6200_BPW85C", "OptoLink_TSAL6200_BPW85C_100mm",
@@ -87,7 +106,7 @@ def main() -> None:
                  [unit("RodTransformer", 1, "Device:L_Ferrite", {}),
                   unit("RodTransformer", 2, "Device:L_Ferrite", {"1": "3", "2": "4"})], (3.81, 1.27))
     with open(os.path.join(HERE, "IsoTherm.kicad_sym"), "w") as fh:
-        fh.write(f'(kicad_symbol_lib (version 20241209) (generator "IsoTherm_make_sym") {opto} {rod} {typek()})')
+        fh.write(f'(kicad_symbol_lib (version 20241209) (generator "IsoTherm_make_sym") {opto} {rod} {typek()} {ucc27282()})')
 
 
 if __name__ == "__main__":

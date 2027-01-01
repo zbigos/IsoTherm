@@ -9430,6 +9430,533 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Nexperia_Schottky_SOD:PMEG4010EH"
+		(pin_numbers hide)
+		(pin_names (offset 1.016) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PMEG4010EH"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Nexperia_Schottky:D_SOD123F_Nexperia_SOD123F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMEG4010EH.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Schottky diode, 40 V, 1 A, Vf 640 mV max, SOD123F (SOD123F)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_keywords" "Schottky diode rectifier Nexperia SOD123F"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "40V 1A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "PMEG4010EH"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Configuration" "single"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vr max" "40 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "If max" "1 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Vf max" "640 mV"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ir max" "100 uA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Ifsm max" "9 A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Cd" "50 pF"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Pinout" "1:K 2:A"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Package" "SOD123F (SOD123F)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "PMEG4010EH_0_1"
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.016 1.016) (xy 1.016 -1.016) (xy -1.016 0) (xy 1.016 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy -0.508 -0.508) (xy -0.508 -1.016) (xy -1.016 -1.016) (xy -1.016 1.016) (xy -1.524 1.016) (xy -1.524 0.508))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+		)
+		(symbol "PMEG4010EH_1_1"
+			(pin passive line (at -3.81 0 0) (length 2.54)
+				(name "K" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at 3.81 0 180) (length 2.54)
+				(name "A" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27))))
+			)
+		)
+	)
+		(symbol "Murata_GRM_1206:GRM31C5C2E153JWA3L"
+		(pin_numbers hide)
+		(pin_names (offset 0.254) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "C"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GRM31C5C2E153JWA3L"
+			(at 0 1.905 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Murata_MLCC:C_Murata_1206_3216Metric_T1.6_C0G"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM31C5C2E153JWA3"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "15nF ±5% 250 V C0G 1206 Murata GRM MLCC (general purpose), 3.2x1.6x1.6 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "15nF 250V C0G"
+			(at 0 -1.905 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "ki_keywords" "cap capacitor ceramic MLCC Murata GRM C0G"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_fp_filters" "C_Murata_*"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "GRM31C5C2E153JWA3L"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Capacitance" "15nF"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tolerance" "±5%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "250 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Dielectric" "C0G"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Size" "1206 (3.2x1.6x1.6 mm)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-55 to 125 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "GRM (general purpose)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Applications" "Consumer equipment, Industrial Equipment, Automotive infotainment/comfort equipment, Medical equipment [GHTF A/B/C] except for implant equipment"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "GRM31C5C2E153JWA3L_0_1"
+			(polyline (pts (xy -0.3048 1.016) (xy -0.3048 -1.016))
+				(stroke (width 0.4064) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.3048 1.016) (xy 0.3048 -1.016))
+				(stroke (width 0.4064) (type default)) (fill (type none)))
+		)
+		(symbol "GRM31C5C2E153JWA3L_1_1"
+			(pin passive line (at -2.54 0 0) (length 2.032)
+				(name "~" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 2.54 0 180) (length 2.032)
+				(name "~" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+		)
+	)
+		(symbol "Panasonic_ERJ_0603:ERJ3EKF4700V"
+		(pin_numbers hide)
+		(pin_names (offset 0.254) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "R"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "ERJ3EKF4700V"
+			(at 0 1.905 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Panasonic_Resistors:R_Panasonic_ERJ-0603"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C304.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "470Ohm 1% 0603 precision thick film resistor, 0.1W, TCR ±100 ppm/K, ERJ-3EK, 1.6x0.8x0.45 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "470 1% 0.1W"
+			(at 0 -1.905 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "ki_keywords" "R res resistor Panasonic ERJ-3EK Automotive AEC-Q200"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_fp_filters" "R_Panasonic_*"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Panasonic"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "ERJ3EKF4700V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Resistance" "470Ohm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Power" "0.1W"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "TCR" "±100 ppm/K"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Voltage" "75 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Case" "0603 (1608)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "AEC-Q200" "Grade 0"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "ERJ3EKF4700V_0_1"
+			(rectangle (start -1.778 -0.762) (end 1.778 0.762)
+				(stroke (width 0.2032) (type default)) (fill (type none)))
+		)
+		(symbol "ERJ3EKF4700V_1_1"
+			(pin passive line (at -2.54 0 0) (length 0.762)
+				(name "~" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 2.54 0 180) (length 0.762)
+				(name "~" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+		)
+	)
+		(symbol "Wurth_LED:150060RS75000"
+		(pin_numbers hide)
+		(pin_names (offset 0.254) hide)
+		(exclude_from_sim no) (in_bom yes) (on_board yes)
+		(property "Reference" "D"
+			(at 0 3.81 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "150060RS75000"
+			(at 0 -2.54 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "Wurth_LEDs:D_Wurth_0603_Red"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/150060RS75000.pdf"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Description" "Red LED 0603, 625 nm, 250 mcd typ at 20 mA, Vf 2.0 V, WL-SMCW water clear, 1.6x0.8x0.7 mm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spec" "Red 625nm 250mcd"
+			(at 0 -4.445 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "ki_keywords" "D LED diode Wurth Red 0603 WL-SMCW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ki_fp_filters" "D_Wurth_*"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "MPN" "150060RS75000"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Series" "WL-SMCW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Colour" "Red"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Dominant wavelength" "625 nm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Peak wavelength" "630 nm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Spectral bandwidth" "15 nm"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Luminous intensity" "250 mcd typ, 120 mcd min (20 mA)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Forward voltage" "2.0 V typ, 2.4 V max (20 mA)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Forward current max" "30 mA"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Peak current max" "100 mA (1/10 duty, 1 kHz)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Reverse voltage max" "5 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Power max" "72 mW"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Viewing angle" "140 deg"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "ESD (HBM)" "2000 V"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Chip" "AlInGaP"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Case" "0603 (1608)"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) hide)
+		)
+		(symbol "150060RS75000_0_1"
+			(polyline (pts (xy -0.762 -1.016) (xy -0.762 1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.762 -1.016) (xy -0.762 0) (xy 0.762 1.016) (xy 0.762 -1.016))
+				(stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.27 0) (xy 1.27 0))
+				(stroke (width 0) (type default)) (fill (type none)))
+			(polyline (pts (xy 0 1.27) (xy -1.016 2.286))
+				(stroke (width 0.15) (type default)) (fill (type none)))
+			(polyline (pts (xy -1.016 1.778) (xy -1.016 2.286) (xy -0.508 2.286))
+				(stroke (width 0.15) (type default)) (fill (type none)))
+			(polyline (pts (xy 1.27 1.27) (xy 0.254 2.286))
+				(stroke (width 0.15) (type default)) (fill (type none)))
+			(polyline (pts (xy 0.254 1.778) (xy 0.254 2.286) (xy 0.762 2.286))
+				(stroke (width 0.15) (type default)) (fill (type none)))
+		)
+		(symbol "150060RS75000_1_1"
+			(pin passive line (at -2.54 0 0) (length 1.27)
+				(name "K" (effects (font (size 1.27 1.27))))
+				(number "1" (effects (font (size 1.27 1.27)))))
+			(pin passive line (at 2.54 0 180) (length 1.27)
+				(name "A" (effects (font (size 1.27 1.27))))
+				(number "2" (effects (font (size 1.27 1.27)))))
+		)
+	)
+		(symbol "Connector:TestPoint"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.762)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "TP"
+			(at 0 6.858 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "test point tp"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Pin* Test*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "TestPoint_0_1"
+			(circle
+				(center 0 3.302)
+				(radius 0.762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "TestPoint_1_1"
+			(pin passive line
+				(at 0 0 90)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	)
 	(text "H1: bond lead to the HV conductor next to the thermocouple."
 		(exclude_from_sim no)
@@ -9871,10 +10398,6 @@
 		(at 78.74 129.54)
 		(uuid "ebe14043-dfcf-5c33-9648-df3870579e32")
 	)
-	(no_connect
-		(at 170.18 139.7)
-		(uuid "ed28c1e5-c9c6-55db-9828-304ab4fad480")
-	)
 	(wire
 		(pts
 			(xy 173.99 49.53) (xy 173.99 59.69)
@@ -10074,16 +10597,6 @@
 			(type default)
 		)
 		(uuid "1c5b01b7-239e-5f24-a110-09bcbd369008")
-	)
-	(wire
-		(pts
-			(xy 74.93 26.67) (xy 93.98 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1d93e096-f5bd-56ee-bd64-e45863bae636")
 	)
 	(wire
 		(pts
@@ -15006,7 +15519,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Murata_GRM_0805:GRM2195C1H153JA01D")
+		(lib_id "Murata_GRM_1206:GRM31C5C2E153JWA3L")
 		(at 55.88 43.18 270)
 		(unit 1)
 		(body_style 1)
@@ -15027,7 +15540,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "GRM2195C1H153JA01D"
+		(property "Value" "GRM31C5C2E153JWA3L"
 			(at 55.88 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -15038,7 +15551,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Murata_MLCC:C_Murata_0805_2012Metric_T0.85_C0G"
+		(property "Footprint" "Murata_MLCC:C_Murata_1206_3216Metric_T1.6_C0G"
 			(at 55.88 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -15049,7 +15562,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM2195C1H153JA01"
+		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM31C5C2E153JWA3"
 			(at 55.88 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -15060,7 +15573,7 @@
 				)
 			)
 		)
-		(property "Description" "15nF ±5% 50 V C0G 0805 Murata GRM MLCC (general purpose), 2x1.25x0.85 mm"
+		(property "Description" "15nF ±5% 250 V C0G 1206 Murata GRM MLCC (general purpose), 3.2x1.6x1.6 mm"
 			(at 55.88 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -15071,7 +15584,7 @@
 				)
 			)
 		)
-		(property "Spec" "15nF 50V C0G"
+		(property "Spec" "15nF 250V C0G"
 			(at 55.88 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -15093,7 +15606,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM2195C1H153JA01D"
+		(property "MPN" "GRM31C5C2E153JWA3L"
 			(at 55.88 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -15126,7 +15639,7 @@
 				)
 			)
 		)
-		(property "Voltage" "50 V"
+		(property "Voltage" "250 V"
 			(at 57.98 45.43 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15148,7 +15661,7 @@
 				(justify left)
 			)
 		)
-		(property "Size" "0805 (2x1.25x0.85 mm)"
+		(property "Size" "1206 (3.2x1.6x1.6 mm)"
 			(at 55.88 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -17278,7 +17791,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Nexperia_Switching_SOD:BAS316")
+		(lib_id "Nexperia_Schottky_SOD:PMEG4010EH")
 		(at 81.28 53.34 270)
 		(unit 1)
 		(body_style 1)
@@ -17299,7 +17812,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BAS316"
+		(property "Value" "PMEG4010EH"
 			(at 83.31 54.3 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17310,7 +17823,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Nexperia_Switching:D_SOD323_Nexperia_SOD323"
+		(property "Footprint" "Nexperia_Schottky:D_SOD123F_Nexperia_SOD123F"
 			(at 81.28 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -17321,7 +17834,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAS316.pdf"
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMEG4010EH.pdf"
 			(at 81.28 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -17332,7 +17845,7 @@
 				)
 			)
 		)
-		(property "Description" "switching diode, 100 V, 250 mA, SOD323 (SOD323)"
+		(property "Description" "Schottky diode, 40 V, 1 A, Vf 640 mV max, SOD123F (SOD123F)"
 			(at 81.28 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -17343,7 +17856,7 @@
 				)
 			)
 		)
-		(property "Spec" "100V 250mA 4ns"
+		(property "Spec" "40V 1A"
 			(at 81.28 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -17365,7 +17878,7 @@
 				)
 			)
 		)
-		(property "MPN" "BAS316"
+		(property "MPN" "PMEG4010EH"
 			(at 81.28 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -17387,7 +17900,7 @@
 				)
 			)
 		)
-		(property "Vr max" "100 V"
+		(property "Vr max" "40 V"
 			(at 81.28 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -17398,7 +17911,7 @@
 				)
 			)
 		)
-		(property "If max" "250 mA"
+		(property "If max" "1 A"
 			(at 81.28 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -17409,7 +17922,7 @@
 				)
 			)
 		)
-		(property "Ifsm max" "4 A"
+		(property "Ifsm max" "9 A"
 			(at 81.28 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -17431,7 +17944,7 @@
 				)
 			)
 		)
-		(property "Vf max" "1000@IF=50mA mV"
+		(property "Vf max" "640 mV"
 			(at 81.28 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -17442,7 +17955,7 @@
 				)
 			)
 		)
-		(property "Ir max" "500@VR=80V nA"
+		(property "Ir max" "100 uA"
 			(at 81.28 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -17486,7 +17999,7 @@
 				)
 			)
 		)
-		(property "Package" "SOD323 (SOD323)"
+		(property "Package" "SOD123F (SOD123F)"
 			(at 81.28 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -19243,7 +19756,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Nexperia_Switching_SOD:BAS316")
+		(lib_id "Nexperia_Schottky_SOD:PMEG4010EH")
 		(at 68.58 53.34 270)
 		(unit 1)
 		(body_style 1)
@@ -19264,7 +19777,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BAS316"
+		(property "Value" "PMEG4010EH"
 			(at 70.61 54.3 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19275,7 +19788,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Nexperia_Switching:D_SOD323_Nexperia_SOD323"
+		(property "Footprint" "Nexperia_Schottky:D_SOD123F_Nexperia_SOD123F"
 			(at 68.58 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -19286,7 +19799,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAS316.pdf"
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMEG4010EH.pdf"
 			(at 68.58 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -19297,7 +19810,7 @@
 				)
 			)
 		)
-		(property "Description" "switching diode, 100 V, 250 mA, SOD323 (SOD323)"
+		(property "Description" "Schottky diode, 40 V, 1 A, Vf 640 mV max, SOD123F (SOD123F)"
 			(at 68.58 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -19308,7 +19821,7 @@
 				)
 			)
 		)
-		(property "Spec" "100V 250mA 4ns"
+		(property "Spec" "40V 1A"
 			(at 68.58 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -19330,7 +19843,7 @@
 				)
 			)
 		)
-		(property "MPN" "BAS316"
+		(property "MPN" "PMEG4010EH"
 			(at 68.58 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -19352,7 +19865,7 @@
 				)
 			)
 		)
-		(property "Vr max" "100 V"
+		(property "Vr max" "40 V"
 			(at 68.58 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -19363,7 +19876,7 @@
 				)
 			)
 		)
-		(property "If max" "250 mA"
+		(property "If max" "1 A"
 			(at 68.58 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -19374,7 +19887,7 @@
 				)
 			)
 		)
-		(property "Ifsm max" "4 A"
+		(property "Ifsm max" "9 A"
 			(at 68.58 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -19396,7 +19909,7 @@
 				)
 			)
 		)
-		(property "Vf max" "1000@IF=50mA mV"
+		(property "Vf max" "640 mV"
 			(at 68.58 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -19407,7 +19920,7 @@
 				)
 			)
 		)
-		(property "Ir max" "500@VR=80V nA"
+		(property "Ir max" "100 uA"
 			(at 68.58 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -19451,7 +19964,7 @@
 				)
 			)
 		)
-		(property "Package" "SOD323 (SOD323)"
+		(property "Package" "SOD123F (SOD123F)"
 			(at 68.58 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -19478,7 +19991,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Nexperia_Switching_SOD:BAS316")
+		(lib_id "Nexperia_Schottky_SOD:PMEG4010EH")
 		(at 81.28 33.02 270)
 		(unit 1)
 		(body_style 1)
@@ -19499,7 +20012,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BAS316"
+		(property "Value" "PMEG4010EH"
 			(at 83.31 33.98 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19510,7 +20023,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Nexperia_Switching:D_SOD323_Nexperia_SOD323"
+		(property "Footprint" "Nexperia_Schottky:D_SOD123F_Nexperia_SOD123F"
 			(at 81.28 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -19521,7 +20034,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAS316.pdf"
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMEG4010EH.pdf"
 			(at 81.28 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -19532,7 +20045,7 @@
 				)
 			)
 		)
-		(property "Description" "switching diode, 100 V, 250 mA, SOD323 (SOD323)"
+		(property "Description" "Schottky diode, 40 V, 1 A, Vf 640 mV max, SOD123F (SOD123F)"
 			(at 81.28 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -19543,7 +20056,7 @@
 				)
 			)
 		)
-		(property "Spec" "100V 250mA 4ns"
+		(property "Spec" "40V 1A"
 			(at 81.28 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -19565,7 +20078,7 @@
 				)
 			)
 		)
-		(property "MPN" "BAS316"
+		(property "MPN" "PMEG4010EH"
 			(at 81.28 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -19587,7 +20100,7 @@
 				)
 			)
 		)
-		(property "Vr max" "100 V"
+		(property "Vr max" "40 V"
 			(at 81.28 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -19598,7 +20111,7 @@
 				)
 			)
 		)
-		(property "If max" "250 mA"
+		(property "If max" "1 A"
 			(at 81.28 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -19609,7 +20122,7 @@
 				)
 			)
 		)
-		(property "Ifsm max" "4 A"
+		(property "Ifsm max" "9 A"
 			(at 81.28 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -19631,7 +20144,7 @@
 				)
 			)
 		)
-		(property "Vf max" "1000@IF=50mA mV"
+		(property "Vf max" "640 mV"
 			(at 81.28 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -19642,7 +20155,7 @@
 				)
 			)
 		)
-		(property "Ir max" "500@VR=80V nA"
+		(property "Ir max" "100 uA"
 			(at 81.28 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -19686,7 +20199,7 @@
 				)
 			)
 		)
-		(property "Package" "SOD323 (SOD323)"
+		(property "Package" "SOD123F (SOD123F)"
 			(at 81.28 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -21179,7 +21692,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Nexperia_Switching_SOD:BAS316")
+		(lib_id "Nexperia_Schottky_SOD:PMEG4010EH")
 		(at 68.58 33.02 270)
 		(unit 1)
 		(body_style 1)
@@ -21200,7 +21713,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BAS316"
+		(property "Value" "PMEG4010EH"
 			(at 70.61 33.98 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21211,7 +21724,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Nexperia_Switching:D_SOD323_Nexperia_SOD323"
+		(property "Footprint" "Nexperia_Schottky:D_SOD123F_Nexperia_SOD123F"
 			(at 68.58 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -21222,7 +21735,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAS316.pdf"
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMEG4010EH.pdf"
 			(at 68.58 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -21233,7 +21746,7 @@
 				)
 			)
 		)
-		(property "Description" "switching diode, 100 V, 250 mA, SOD323 (SOD323)"
+		(property "Description" "Schottky diode, 40 V, 1 A, Vf 640 mV max, SOD123F (SOD123F)"
 			(at 68.58 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -21244,7 +21757,7 @@
 				)
 			)
 		)
-		(property "Spec" "100V 250mA 4ns"
+		(property "Spec" "40V 1A"
 			(at 68.58 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -21266,7 +21779,7 @@
 				)
 			)
 		)
-		(property "MPN" "BAS316"
+		(property "MPN" "PMEG4010EH"
 			(at 68.58 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -21288,7 +21801,7 @@
 				)
 			)
 		)
-		(property "Vr max" "100 V"
+		(property "Vr max" "40 V"
 			(at 68.58 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -21299,7 +21812,7 @@
 				)
 			)
 		)
-		(property "If max" "250 mA"
+		(property "If max" "1 A"
 			(at 68.58 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -21310,7 +21823,7 @@
 				)
 			)
 		)
-		(property "Ifsm max" "4 A"
+		(property "Ifsm max" "9 A"
 			(at 68.58 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -21332,7 +21845,7 @@
 				)
 			)
 		)
-		(property "Vf max" "1000@IF=50mA mV"
+		(property "Vf max" "640 mV"
 			(at 68.58 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -21343,7 +21856,7 @@
 				)
 			)
 		)
-		(property "Ir max" "500@VR=80V nA"
+		(property "Ir max" "100 uA"
 			(at 68.58 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -21387,7 +21900,7 @@
 				)
 			)
 		)
-		(property "Package" "SOD323 (SOD323)"
+		(property "Package" "SOD123F (SOD123F)"
 			(at 68.58 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -23025,6 +23538,873 @@
 			(project "IsoTherm"
 				(path "/574b381a-0653-545c-84b4-182533bbfcb2/ab3f11c7-0538-5d9d-a4aa-e7ac42050c32"
 					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Panasonic_ERJ_0603:ERJ3EKF4700V")
+		(at 175.26 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3d708fc2-63ac-4d9f-b2b2-d742b2f6364b")
+		(property "Reference" "R32"
+			(at 172.72 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ERJ3EKF4700V"
+			(at 175.26 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Panasonic_Resistors:R_Panasonic_ERJ-0603"
+			(at 175.26 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDN0000/AOA0000C304.pdf"
+			(at 175.26 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "470Ohm 1% 0603 precision thick film resistor, 0.1W, TCR ±100 ppm/K, ERJ-3EK, 1.6x0.8x0.45 mm"
+			(at 175.26 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Spec" "470 1% 0.1W"
+			(at 172.72 137.668 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+				(justify left)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
+			(at 175.26 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ERJ3EKF4700V"
+			(at 175.26 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Resistance" "470Ohm"
+			(at 175.26 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 175.26 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "0.1W"
+			(at 175.26 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TCR" "±100 ppm/K"
+			(at 175.26 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "75 V"
+			(at 175.26 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Case" "0603 (1608)"
+			(at 175.26 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "AEC-Q200" "Grade 0"
+			(at 175.26 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "32bdb63c-ab85-4ac2-b120-11e2a04cdaa7")
+		)
+		(pin "2"
+			(uuid "9f87be5b-22d8-4d77-a612-0c962512f47f")
+		)
+		(instances
+			(project "IsoTherm"
+				(path "/574b381a-0653-545c-84b4-182533bbfcb2/ab3f11c7-0538-5d9d-a4aa-e7ac42050c32"
+					(reference "R32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Wurth_LED:150060RS75000")
+		(at 187.96 139.7 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bf64bf2c-fda8-4d65-b8bb-e742a0e0e686")
+		(property "Reference" "D9"
+			(at 193.04 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "150060RS75000"
+			(at 187.96 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Wurth_LEDs:D_Wurth_0603_Red"
+			(at 187.96 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/150060RS75000.pdf"
+			(at 187.96 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Red LED 0603, 625 nm, 250 mcd typ at 20 mA, Vf 2.0 V, WL-SMCW water clear, 1.6x0.8x0.7 mm"
+			(at 187.96 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Spec" "Red 625nm 250mcd"
+			(at 193.04 137.668 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+				(justify left)
+			)
+		)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 187.96 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "150060RS75000"
+			(at 187.96 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Series" "WL-SMCW"
+			(at 187.96 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Colour" "Red"
+			(at 187.96 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dominant wavelength" "625 nm"
+			(at 187.96 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Peak wavelength" "630 nm"
+			(at 187.96 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Spectral bandwidth" "15 nm"
+			(at 187.96 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Luminous intensity" "250 mcd typ, 120 mcd min (20 mA)"
+			(at 187.96 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Forward voltage" "2.0 V typ, 2.4 V max (20 mA)"
+			(at 187.96 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Forward current max" "30 mA"
+			(at 187.96 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Peak current max" "100 mA (1/10 duty, 1 kHz)"
+			(at 187.96 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reverse voltage max" "5 V"
+			(at 187.96 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power max" "72 mW"
+			(at 187.96 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Viewing angle" "140 deg"
+			(at 187.96 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ESD (HBM)" "2000 V"
+			(at 187.96 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Chip" "AlInGaP"
+			(at 187.96 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Case" "0603 (1608)"
+			(at 187.96 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 187.96 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c994cdb0-a7b8-4f37-a8c4-994c841ff76c")
+		)
+		(pin "2"
+			(uuid "9d53a3f1-8f67-44fd-9e30-6003e87cbc48")
+		)
+		(instances
+			(project "IsoTherm"
+				(path "/574b381a-0653-545c-84b4-182533bbfcb2/ab3f11c7-0538-5d9d-a4aa-e7ac42050c32"
+					(reference "D9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 170.18 139.7) (xy 172.72 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45fcd569-380c-4dfe-940e-8083fef792db")
+	)
+	(wire
+		(pts
+			(xy 177.8 139.7) (xy 185.42 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1fca948c-fa58-4f8f-ae5c-cdb4825ce81b")
+	)
+	(wire
+		(pts
+			(xy 190.5 139.7) (xy 193.04 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbffbc5c-10b3-42ea-a708-1d9d0a5a2e63")
+	)
+	(wire
+		(pts
+			(xy 193.04 139.7) (xy 193.04 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48da8c73-6f86-41a3-8fe8-be652ba74d71")
+	)
+	(symbol
+		(lib_id "a7_board:GND_HV")
+		(at 193.04 142.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e056ef49-ac82-4cc9-804a-7adac2dd4fe9")
+		(property "Reference" "#PWR0106"
+			(at 193.04 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_HV"
+			(at 193.04 146.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 193.04 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 193.04 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8708b500-3850-4c55-9220-1f7c2ac7b82c")
+		)
+		(instances
+			(project "IsoTherm"
+				(path "/574b381a-0653-545c-84b4-182533bbfcb2/ab3f11c7-0538-5d9d-a4aa-e7ac42050c32"
+					(reference "#PWR0106")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 74.93 26.67) (xy 87.63 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b954812-6318-434a-9658-61ea61c5608b")
+	)
+	(wire
+		(pts
+			(xy 87.63 26.67) (xy 93.98 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c117fa36-faaf-4286-b585-b45187c54134")
+	)
+	(junction
+		(at 87.63 26.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "db76291b-3b75-437e-a042-9d2565f2e336")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 87.63 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dadcd2b5-33eb-4344-826f-29ce59c78af2")
+		(property "Reference" "TP5"
+			(at 89.154 22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "VRAW_HV"
+			(at 89.154 24.384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm"
+			(at 87.63 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 87.63 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 87.63 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b8522e00-2c2c-4c80-95b6-78e58a158cf1")
+		)
+		(instances
+			(project "IsoTherm"
+				(path "/574b381a-0653-545c-84b4-182533bbfcb2/ab3f11c7-0538-5d9d-a4aa-e7ac42050c32"
+					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 50.8 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bd39aade-2508-49e0-89f8-280cf55ea635")
+		(property "Reference" "TP6"
+			(at 43.18 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND_HV"
+			(at 43.18 53.594 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm"
+			(at 50.8 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 50.8 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "74f00469-6aba-4e1d-8345-8bcceef988ef")
+		)
+		(instances
+			(project "IsoTherm"
+				(path "/574b381a-0653-545c-84b4-182533bbfcb2/ab3f11c7-0538-5d9d-a4aa-e7ac42050c32"
+					(reference "TP6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 50.8 55.88) (xy 50.8 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e67b6b7a-9c98-471d-889e-e8edc1c31331")
+	)
+	(symbol
+		(lib_id "a7_board:GND_HV")
+		(at 50.8 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9cd03993-6025-4aa9-ac69-6fe0cf79bae6")
+		(property "Reference" "#PWR0107"
+			(at 50.8 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_HV"
+			(at 50.8 63.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 50.8 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8ab77175-b4fd-4e8e-8633-b1e55d1cc6c6")
+		)
+		(instances
+			(project "IsoTherm"
+				(path "/574b381a-0653-545c-84b4-182533bbfcb2/ab3f11c7-0538-5d9d-a4aa-e7ac42050c32"
+					(reference "#PWR0107")
 					(unit 1)
 				)
 			)
