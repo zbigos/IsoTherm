@@ -16,8 +16,9 @@ Most parts come from [gigalib](https://github.com/zbigos/kicad-gigalib): add its
 
 ## HV bond
 
-H101 is a ring-lug pad for a lead to the HV conductor next to the thermocouple. R141-R148 (8 x Vishay VR37 120k,
-960k, 8 x 3.5 kV) hold GND_HV at that potential and stand off the full step at switch-on or an arc.
+H1 is a ring-lug pad for a lead to the HV conductor next to the thermocouple. R7 (Vishay VR37 1M) holds GND_HV
+at that potential; GDT1 (Bourns GDT25-23, 230 V) across it fires on fast steps (600 V at 1 kV/us), so R7 never sees
+more than that at switch-on or an arc.
 
 ## Regenerating
 
