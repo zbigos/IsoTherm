@@ -1,0 +1,20 @@
+name: IsoTherm LV side
+description: |
+  U7 on the LV board as drawn in hw/lv_mcu.kicad_sch: an 8 MHz oscillator into OSC_IN (HSE bypass), the coil
+  half-bridge on TIM1 CH1/CH1N (CH1N needs the partial remap, since PB13 is the DAC clock), the optical link in,
+  CAN, the TMP117 and the DAC8565 on SPI2 (no MISO), and the status LED.
+part: STM32F103CBT6
+pins:
+  oscillator: RCC_OSC_IN@PD0
+  coil_hi: TIM1_CH1@PA8
+  coil_lo: TIM1_CH1N@PA7
+  opt_rx: USART1_RX@PA10
+  can_rx: CAN_RX@PA11
+  can_tx: CAN_TX@PA12
+  tmp_scl: I2C2_SCL@PB10
+  tmp_sda: I2C2_SDA@PB11
+  dac_sclk: SPI2_SCK@PB13
+  dac_din: SPI2_MOSI@PB15
+  dac_sync: gpio@PB12
+  dac_rst: gpio@PB14
+  led: gpio@PB0
