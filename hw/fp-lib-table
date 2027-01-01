@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "IsoTherm")(type "KiCad")(uri "${KIPRJMOD}/lib/IsoTherm.pretty")(options "")(descr "IsoTherm project parts"))
+)
