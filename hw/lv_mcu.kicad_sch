@@ -12680,6 +12680,91 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 156.21 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "04863850-6fd0-4d24-a02e-caeafe5bd731")
+		(property "Reference" "J7"
+			(at 156.21 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SWD"
+			(at 156.21 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+			(at 156.21 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 156.21 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "afe04073-6b51-43a7-b6d2-7dc58f967896")
+		)
+		(pin "2"
+			(uuid "7795dedc-aa0d-4fda-8d2a-331e48ad97e1")
+		)
+		(pin "3"
+			(uuid "7b2eb26c-a7b0-4c33-a588-c930ddfd7c3d")
+		)
+		(pin "4"
+			(uuid "4079043c-21f5-4007-b9c0-af02012c5f0f")
+		)
+		(instances
+			(project "IsoTherm"
+				(path "/574b381a-0653-545c-84b4-182533bbfcb2/9878922b-8af5-5d76-87b1-9cee81b5ca13"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Panasonic_ERJ_0603:ERJ3EKF33R0V")
 		(at 60.96 110.49 180)
 		(unit 1)
@@ -18268,7 +18353,7 @@
 				)
 			)
 		)
-		(property "Footprint" "JST_XH_Upright:JST_XH_Upright_1x02_P2.50mm_SMD"
+		(property "Footprint" "Connector_Phoenix_MC:PhoenixContact_MC_1,5_2-GF-3.5_1x02_P3.50mm_Horizontal_ThreadedFlange"
 			(at 35.56 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -21350,93 +21435,6 @@
 			(project "IsoTherm"
 				(path "/574b381a-0653-545c-84b4-182533bbfcb2/9878922b-8af5-5d76-87b1-9cee81b5ca13"
 					(reference "#PWR071")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x04")
-		(at 156.21 133.35 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cb68ac43-43a5-5ef9-be98-0b518d11f47d")
-		(property "Reference" "J4"
-			(at 158.75 132.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SWD"
-			(at 158.75 134.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.635 0.635)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "JST_XH_Upright:JST_XH_Upright_1x04_P2.50mm_SMD"
-			(at 156.21 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 156.21 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 156.21 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "024c7068-d7a6-51ec-9f10-55b984e766fc")
-		)
-		(pin "2"
-			(uuid "678b917b-238d-5e0f-862c-9c989f20417f")
-		)
-		(pin "3"
-			(uuid "7c26ef42-2baa-59d4-9ebd-cb2e9a50c86b")
-		)
-		(pin "4"
-			(uuid "3d66ceb3-aceb-5519-80db-01c9e5c518a0")
-		)
-		(instances
-			(project "IsoTherm"
-				(path "/574b381a-0653-545c-84b4-182533bbfcb2/9878922b-8af5-5d76-87b1-9cee81b5ca13"
-					(reference "J4")
 					(unit 1)
 				)
 			)
