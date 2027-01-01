@@ -52,8 +52,8 @@
         "zones": {
           "border_display_style": 2,
           "border_hatch_pitch": 0.5,
-          "corner_radius": 0.0,
-          "corner_smoothing": 0,
+          "corner_radius": 0.5,
+          "corner_smoothing": 2,
           "fill_mode": 0,
           "hatch_gap": 1.5,
           "hatch_orientation": 0.0,
@@ -63,7 +63,7 @@
           "min_clearance": 0.25,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
-          "pad_connection": 1,
+          "pad_connection": 2,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
@@ -159,7 +159,7 @@
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.2,
+        "min_track_width": 0.15,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
         "solder_mask_to_copper_clearance": 0.0,
@@ -211,7 +211,9 @@
       ],
       "track_widths": [
         0.0,
+        0.2,
         0.25,
+        0.3,
         0.5
       ],
       "tuning_pattern_settings": {
@@ -514,7 +516,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.15,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -525,7 +527,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.15,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
@@ -680,7 +682,7 @@
         "uuid": "574b381a-0653-545c-84b4-182533bbfcb2"
       }
     ],
-    "used_designators": "#FLG0c1-3,#FLGca1-3,L1-2,D1-7,T1,#PWR1-94,C1-39,H1-9,J1-7,R1-27,U1-12,X1",
+    "used_designators": "#FLG0c1-3,#FLGca1-3,L1-2,D1-7,T1,#PWR1-94,C1-39,H1-9,J1-7,R1-27,U1-12,X1,GDT1",
     "variants": []
   },
   "sheets": [

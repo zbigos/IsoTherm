@@ -1322,10 +1322,9 @@
 						)
 					)
 				)
-				(pin no_connect line
-					(at -12.7 -20.32 0)
+				(pin passive line
+					(at 12.7 -10.16 180)
 					(length 2.54)
-					(hide yes)
 					(name "NC"
 						(effects
 							(font
@@ -10330,6 +10329,12 @@
 		(uuid "c2d156be-7da9-45ea-a1ec-8d99d1fb4260")
 	)
 	(junction
+		(at 109.22 31.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c4ea195b-ad0b-4929-919c-1cc957122f26")
+	)
+	(junction
 		(at 27.94 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11857,7 +11862,17 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 31.75) (xy 111.76 31.75)
+			(xy 106.68 34.29) (xy 109.22 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3c22a2c-70ff-401d-ac51-7315c839f597")
+	)
+	(wire
+		(pts
+			(xy 106.68 31.75) (xy 109.22 31.75)
 		)
 		(stroke
 			(width 0)
@@ -11974,6 +11989,16 @@
 			(type default)
 		)
 		(uuid "de3c6337-3260-5e36-ae31-725ea06a682a")
+	)
+	(wire
+		(pts
+			(xy 109.22 31.75) (xy 111.76 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de635a65-ee3c-43bc-b269-f28318a86454")
 	)
 	(wire
 		(pts
@@ -12234,6 +12259,16 @@
 			(type default)
 		)
 		(uuid "fc2391fe-22ee-5fc1-a02a-e6740039c722")
+	)
+	(wire
+		(pts
+			(xy 109.22 31.75) (xy 109.22 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fdffd679-3664-4f52-a0a7-669d0bf6b66c")
 	)
 	(wire
 		(pts
@@ -16999,7 +17034,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "JST_XH_Upright:JST_XH_Upright_1x03_P2.50mm_SMD"
+		(property "Footprint" "Connector_JST:JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal"
 			(at 276.86 137.16 0)
 			(hide yes)
 			(show_name no)
