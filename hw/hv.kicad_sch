@@ -22222,7 +22222,7 @@
 				)
 			)
 		)
-		(property "Footprint" "JST_XH_Upright:JST_XH_Upright_1x04_P2.50mm_SMD"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
 			(at 119.38 144.78 0)
 			(hide yes)
 			(show_name no)
