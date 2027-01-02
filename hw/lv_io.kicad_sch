@@ -2332,7 +2332,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "IsoTherm:UCC27282" (pin_names (offset 0.508)) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "U" (at -7.62 11.43 0) (effects (font (size 1.27 1.27)) (justify left) )) (property "Value" "UCC27282DR" (at -7.62 8.89 0) (effects (font (size 1.27 1.27)) (justify left) )) (property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm" (at 0 0 0) (effects (font (size 1.27 1.27))  (hide yes))) (property "Datasheet" "https://www.ti.com/lit/gpn/ucc27282" (at 0 0 0) (effects (font (size 1.27 1.27))  (hide yes))) (property "Description" "120 V 3 A half-bridge gate driver, 5 V UVLO, input interlock, bootstrap diode, SOIC-8" (at 0 0 0) (effects (font (size 1.27 1.27))  (hide yes))) (property "Manufacturer" "Texas Instruments" (at 0 0 0) (effects (font (size 1.27 1.27))  (hide yes))) (property "MPN" "UCC27282DR" (at 0 0 0) (effects (font (size 1.27 1.27))  (hide yes))) (symbol "UCC27282_0_1" (rectangle (start -7.62 7.62) (end 7.62 -10.16) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "UCC27282_1_1" (pin power_in line (at -10.16 5.08 0) (length 2.54) (name "VDD" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin input line (at -10.16 0 0) (length 2.54) (name "HI" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27))))) (pin input line (at -10.16 -2.54 0) (length 2.54) (name "LI" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27))))) (pin power_in line (at -10.16 -7.62 0) (length 2.54) (name "VSS" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27))))) (pin output line (at 10.16 5.08 180) (length 2.54) (name "HO" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin passive line (at 10.16 2.54 180) (length 2.54) (name "HB" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin passive line (at 10.16 -2.54 180) (length 2.54) (name "HS" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27))))) (pin output line (at 10.16 -7.62 180) (length 2.54) (name "LO" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27)))))))
+		(symbol "IsoTherm:UCC27201A" (pin_names (offset 0.508)) (exclude_from_sim no) (in_bom yes) (on_board yes) (property "Reference" "U" (at -7.62 11.43 0) (effects (font (size 1.27 1.27)) (justify left) )) (property "Value" "UCC27201ADR" (at -7.62 8.89 0) (effects (font (size 1.27 1.27)) (justify left) )) (property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm" (at 0 0 0) (effects (font (size 1.27 1.27))  (hide yes))) (property "Datasheet" "https://www.ti.com/lit/gpn/ucc27201a" (at 0 0 0) (effects (font (size 1.27 1.27))  (hide yes))) (property "Description" "120 V 3 A half-bridge gate driver, 5 V UVLO, input interlock, bootstrap diode, SOIC-8" (at 0 0 0) (effects (font (size 1.27 1.27))  (hide yes))) (property "Manufacturer" "Texas Instruments" (at 0 0 0) (effects (font (size 1.27 1.27))  (hide yes))) (property "MPN" "UCC27201ADR" (at 0 0 0) (effects (font (size 1.27 1.27))  (hide yes))) (symbol "UCC27201A_0_1" (rectangle (start -7.62 7.62) (end 7.62 -10.16) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "UCC27201A_1_1" (pin power_in line (at -10.16 5.08 0) (length 2.54) (name "VDD" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin input line (at -10.16 0 0) (length 2.54) (name "HI" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27))))) (pin input line (at -10.16 -2.54 0) (length 2.54) (name "LI" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27))))) (pin power_in line (at -10.16 -7.62 0) (length 2.54) (name "VSS" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27))))) (pin output line (at 10.16 5.08 180) (length 2.54) (name "HO" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin passive line (at 10.16 2.54 180) (length 2.54) (name "HB" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin passive line (at 10.16 -2.54 180) (length 2.54) (name "HS" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27))))) (pin output line (at 10.16 -7.62 180) (length 2.54) (name "LO" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27)))))))
 		(symbol "a7_board:+12V"
 			(power global)
 			(pin_names
@@ -3354,7 +3354,7 @@
 		)
 	)
 	)
-	(text "Place U302 against J301: it measures the cold junction."
+	(text "Place U12 (TMP117, LV MCU sheet) against J5: it measures the cold junction."
 		(exclude_from_sim no)
 		(at 118.11 66.04 0)
 		(effects
@@ -3579,16 +3579,6 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 40.64) (xy 53.34 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4202d69c-dd81-509b-ab6e-75b90fa6c73c")
-	)
-	(wire
-		(pts
 			(xy 22.86 63.5) (xy 22.86 68.58)
 		)
 		(stroke
@@ -3696,16 +3686,6 @@
 			(type default)
 		)
 		(uuid "a170a6c4-366e-5a7b-9f4c-b50a52f78af2")
-	)
-	(wire
-		(pts
-			(xy 53.34 43.18) (xy 55.88 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a66c59c2-c1ea-583f-bc18-150ce9ab764c")
 	)
 	(wire
 		(pts
@@ -5453,83 +5433,6 @@
 		)
 	)
 	(symbol
-		(lib_id "a7_board:+3V3")
-		(at 53.34 40.64 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8d793427-10ea-57c0-a871-2debdf080b4b")
-		(property "Reference" "#PWR076"
-			(at 53.34 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 53.34 36.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 53.34 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 53.34 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 53.34 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "25dd5cc6-0bdc-5320-918d-62bdc3822766")
-		)
-		(instances
-			(project "IsoTherm"
-				(path "/574b381a-0653-545c-84b4-182533bbfcb2/5f60f9d9-53cd-5222-b797-437a572dcb48"
-					(reference "#PWR076")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "a7_board:GND")
 		(at 38.1 38.1 0)
 		(unit 1)
@@ -6586,7 +6489,7 @@
 		)
 	)
 	(symbol
-		(lib_id "IsoTherm:UCC27282")
+		(lib_id "IsoTherm:UCC27201A")
 		(at 101.6 124.46 0)
 		(unit 1)
 		(body_style 1)
@@ -6607,7 +6510,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "UCC27282DR"
+		(property "Value" "UCC27201ADR"
 			(at 93.98 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6629,7 +6532,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/gpn/ucc27282"
+		(property "Datasheet" "https://www.ti.com/lit/gpn/ucc27201a"
 			(at 101.6 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -6662,7 +6565,7 @@
 				)
 			)
 		)
-		(property "MPN" "UCC27282DR"
+		(property "MPN" "UCC27201ADR"
 			(at 101.6 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -10604,7 +10507,7 @@
 			)
 		)
 	)
-	(text "Coil drive: TIM1 CH1 (PA8, HI) and CH1N (PA7, LI, partial remap) with dead time; the UCC27282 interlock also blocks overlap."
+	(text "Coil drive: TIM1 CH1 (PA8, HI) and CH1N (PA7, LI, partial remap) with dead time; the UCC27201A has no interlock, so the dead time is all that stops shoot-through."
 		(exclude_from_sim no)
 		(at 73.66 152.4 0)
 		(effects
@@ -10625,5 +10528,16 @@
 			(justify left bottom)
 		)
 		(uuid "a19fe30b-5929-4f84-94ac-10abef2033f9")
+	)
+	(global_label "DAC_LDAC"
+		(shape input)
+		(at 55.88 43.18 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "55078f29-6abc-46a3-8441-1c6574d515e4")
 	)
 )

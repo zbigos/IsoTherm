@@ -24,8 +24,8 @@ class AShape:
     round_r: float = 1.5      # outside corner radius
     thick: float = 24.0       # along X
     skin: float = 1.0         # back face left solid, no counter or arch
-    insert_d: float = 4.0     # hole for an M3 x 5.7 x 4.6 insert: CHECK the insert's datasheet
-    insert_depth: float = 6.0
+    insert_d: float = 4.0     # ruthex M3 x 5.7 (OD 4.6): 4.0 mm hole, at least 6.7 deep (L + 1), 1.6 mm wall
+    insert_depth: float = 6.7
 
 
 def profile(a: AShape, filled: bool = False) -> Polygon:
