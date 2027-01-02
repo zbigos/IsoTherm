@@ -17,7 +17,7 @@ Two boards, held together by 3D-printed parts:
 | `IsoTherm.pdf` | the schematic |
 | `bom.py`, `bom/` | bill of materials (CSV and Markdown), made from the schematic |
 | `pinout/` | both MCUs' pin assignments as [stm32-pinout-tools](https://github.com/zbigos/stm32-pinout-tools) design files |
-| `lib/` | project parts: optical link, rod transformer, type K socket, UCC27282 (symbols, footprints, 3D) |
+| `lib/` | project parts: optical link, rod transformer, type K socket, UCC27201A (symbols, footprints, 3D) |
 | `mech/` | CadQuery scripts and STEPs of the tube holders, bobbins and end plugs (3D printed) |
 | `gen/` | the generator the first schematic came from; the sheets are edited by hand since |
 
@@ -38,8 +38,9 @@ its libraries with KiCad.
 
 ## Coil drive
 
-U13 (UCC27282) drives a half-bridge of two BSZ063N04LS6 from +12 V. Its high-side input is TIM1 CH1 on PA8 and its
-low-side input TIM1 CH1N on PA7 (TIM1 partial remap; the default CH1N pin PB13 is the DAC clock). The switch node
+U13 (UCC27201A) drives a half-bridge of two BSZ063N04LS6 from +12 V. Its high-side input is TIM1 CH1 on PA8 and its
+low-side input TIM1 CH1N on PA7 (TIM1 partial remap; the default CH1N pin PB13 is the DAC clock). The UCC27201A has no input interlock: the timer's
+dead time is what keeps both FETs from conducting at once; its 68 kΩ input pull-downs hold both off in reset. The switch node
 goes through C44 (15 nF C0G) into the primary of T1, and back through R31 (0.1 Ω, 100 mV/A at TP3) to ground.
 C45 and C46 are unfitted 1206 C0G pads in parallel with C44 for tuning the resonance. Test points SW and I_PRI are
 for the scope.
@@ -68,7 +69,3 @@ stm32pinout design hw/pinout/hv.yaml
 ```
 
 Each file locks every pin the schematic uses; the planner fails if they can't all coexist.
-
-## Open points
-
-- UCC27282DR is out of stock everywhere; it needs a replacement.
