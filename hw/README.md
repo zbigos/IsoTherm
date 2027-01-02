@@ -71,5 +71,4 @@ Each file locks every pin the schematic uses; the planner fails if they can't al
 
 ## Open points
 
-- TSAL6200 / BPW85C dimensions in the models are estimates; check against the datasheets.
-- BPW85C: some distributors list it as being discontinued (TEFT4300 is a candidate).
+- UCC27282DR is out of stock everywhere; it needs a replacement.

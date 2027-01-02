@@ -100,7 +100,7 @@ def optical() -> None:
     holder_marks(fp, a, ol.FACE)
     x = ol.FACE + a.thick + 3.0
     p = ol.SPREAD / 2
-    # CHECK lead order against the datasheets: LED anode is the long lead, BPW85C collector per its drawing
+    # pad 1 (square) = TSAL6200 anode, its long lead; pad 3 (square) = BPW85C collector, its short lead (datasheets)
     for num, at in (("1", (-x, -p)), ("2", (-x, p)), ("3", (x, -p)), ("4", (x, p))):
         fp.pad(num, at, 1.0, 2.5, square=num in ("1", "3"))
     r = ol.TUBE_OD / 2
