@@ -18,7 +18,7 @@ Two boards, held together by 3D-printed parts:
 | `pinout/` | both MCUs' pin assignments as [stm32-pinout-tools](https://github.com/zbigos/stm32-pinout-tools) design files |
 | `lib/` | project parts: optical link, rod transformer, type K socket, UCC27282 (symbols, footprints, 3D) |
 | `mech/` | CadQuery scripts and STEPs of the tube holders, bobbins and end plugs (3D printed) |
-| `mech/stand/` | OpenSCAD stand for both boards (bridge + LV tower), M3 inserts, screws to a 50 mm grid base plate |
+| `mech/stand/` | OpenSCAD plate with standoffs (M3 inserts), print one per board; M3 screws to a 50 mm grid base plate |
 | `gen/` | the generator the first schematic came from; the sheets are edited by hand since |
 
 Most parts come from [gigalib](https://github.com/zbigos/kicad-gigalib): run its `tools/sync_kicad.py` to register
