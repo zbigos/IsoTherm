@@ -10702,7 +10702,7 @@
 		)
 		(uuid "9bc8f8c1-ec90-5061-b8c6-b538972d0991")
 	)
-	(text "U111: 450 kHz, PFM at light load, internal compensation"
+	(text "U3: 450 kHz, PFM at light load, internal compensation"
 		(exclude_from_sim no)
 		(at 118.11 69.85 0)
 		(effects
@@ -10724,7 +10724,7 @@
 		)
 		(uuid "ae02d4b6-c6df-5c0f-850a-a66e6666a071")
 	)
-	(text "D105 takes the no-load overshoot: check its temperature on first power-up."
+	(text "D5 takes the no-load overshoot: check its temperature on first power-up."
 		(exclude_from_sim no)
 		(at 22.86 77.47 0)
 		(effects

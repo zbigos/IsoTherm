@@ -10461,7 +10461,7 @@
 		)
 		(uuid "1bc35f13-b446-5809-a0d4-b4cf6729d124")
 	)
-	(text "Put R232 next to the oscillator\nLoad: 15 pF max"
+	(text "Put R15 next to the oscillator\nLoad: 15 pF max"
 		(exclude_from_sim no)
 		(at 33.274 119.38 0)
 		(effects
@@ -10472,7 +10472,7 @@
 		)
 		(uuid "262fc316-704a-5084-935c-1c24a1e71181")
 	)
-	(text "U211: 450 kHz, PFM at light load, internal compensation"
+	(text "U6: 450 kHz, PFM at light load, internal compensation"
 		(exclude_from_sim no)
 		(at 81.28 67.31 0)
 		(effects

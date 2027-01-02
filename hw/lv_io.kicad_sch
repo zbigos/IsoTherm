@@ -3354,7 +3354,7 @@
 		)
 	)
 	)
-	(text "Place U302 against J301: it measures the cold junction."
+	(text "Place U12 (TMP117, LV MCU sheet) against J5: it measures the cold junction."
 		(exclude_from_sim no)
 		(at 118.11 66.04 0)
 		(effects
