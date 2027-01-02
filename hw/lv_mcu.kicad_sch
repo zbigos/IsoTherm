@@ -10760,10 +10760,6 @@
 		(uuid "9f05a2ac-1fea-5d95-a2dc-53f61052a1ee")
 	)
 	(no_connect
-		(at 92.71 151.13)
-		(uuid "b8bd1e35-598f-51a0-80c9-66aaca56d54c")
-	)
-	(no_connect
 		(at 92.71 135.89)
 		(uuid "bc636977-3be9-5dde-8e3a-5ae27281ecff")
 	)
@@ -24067,5 +24063,26 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 92.71 151.13) (xy 90.17 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca790213-f841-4d6d-b502-35b82b51cb71")
+	)
+	(global_label "DAC_LDAC"
+		(shape output)
+		(at 90.17 151.13 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "00ed67f2-44ee-4b5e-baf2-e9ccef71bf7b")
 	)
 )

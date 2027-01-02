@@ -17,4 +17,5 @@ pins:
   dac_din: SPI2_MOSI@PB15
   dac_sync: gpio@PB12
   dac_rst: gpio@PB14
+  dac_ldac: gpio@PB9
   led: gpio@PB0

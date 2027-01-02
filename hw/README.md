@@ -3,7 +3,8 @@
 Reads a type K thermocouple sitting at up to 25 kV and hands the reading to ordinary instruments on the ground side.
 Two boards, held together by 3D-printed parts:
 
-- **HV side** floats at the thermocouple's potential. A MAX31856 reads the thermocouple and an STM32F103CBT6
+- **HV side** floats at the thermocouple's potential. A MAX31856 reads the thermocouple, a TMP117 at the socket
+  gives the cold junction (the MAX31856's own sensor sits too far from it), and an STM32F103CBT6
   sends the readings over an IR LED (TSAL6200) down an acrylic tube to a phototransistor (BPW85C). Power comes
   in through a ferrite rod transformer, rectified by four PMEG4010EH Schottkys, then a buck to 4 V and an LDO to 3.3 V.
 - **LV side** takes 12 V, drives the transformer primary and receives the optical link on a second STM32F103CBT6.
@@ -18,7 +19,6 @@ Two boards, held together by 3D-printed parts:
 | `pinout/` | both MCUs' pin assignments as [stm32-pinout-tools](https://github.com/zbigos/stm32-pinout-tools) design files |
 | `lib/` | project parts: optical link, rod transformer, type K socket, UCC27282 (symbols, footprints, 3D) |
 | `mech/` | CadQuery scripts and STEPs of the tube holders, bobbins and end plugs (3D printed) |
-| `mech/stand/` | OpenSCAD plate with standoffs (M3 inserts), print one per board; M3 screws to a 50 mm grid base plate |
 | `gen/` | the generator the first schematic came from; the sheets are edited by hand since |
 
 Most parts come from [gigalib](https://github.com/zbigos/kicad-gigalib): run its `tools/sync_kicad.py` to register
@@ -27,12 +27,14 @@ its libraries with KiCad.
 ## Sheets
 
 1. **Root**: the two boards' sheets.
-2. **HV side**: rectifier and tuning capacitor C2, buck U3 and LDO U5, MAX31856 U1 on SPI1, STM32 U4 driving the
-   IR LED from PA2 (USART2 TX), status LED on PB0, SWD on J2, HV bond (H1, R7, GDT1), test points VRAW_HV and GND_HV.
+2. **HV side**: rectifier and tuning capacitor C2, buck U3 and LDO U5, MAX31856 U1 on SPI1, cold-junction TMP117
+   U14 next to J1 on I2C1 (PB8/PB9, remapped), STM32 U4 switching the IR LED through Q3 (PMV32UP, high side,
+   39 Ω: about 50 mA) from PB6 (USART1 TX, remapped), status LED on PB0, SWD on J2, HV bond (H1, R7, GDT1),
+   test points VRAW_HV and GND_HV.
 3. **LV MCU and power**: 12 V in on J3 with reverse and surge protection, buck U6 and LDO U8, STM32 U7 with an
    8 MHz oscillator into OSC_IN, optical receiver U2B on PA10 (USART1 RX), CAN on J6, TMP117, status LED on PB0,
    SWD on J7, test point OPT_RX.
-4. **LV I/O**: DAC8565 on SPI2 to the fake type K output J5, and the coil drive.
+4. **LV I/O**: DAC8565 on SPI2 (LDAC on PB9) to the fake type K output J5, and the coil drive.
 
 ## Coil drive
 
@@ -69,7 +71,5 @@ Each file locks every pin the schematic uses; the planner fails if they can't al
 
 ## Open points
 
-- The IR LED is sunk by PA2 through R3 (1 kΩ), about 1.5 mA. The longer optical path needs a transistor drive at
-  about 50 mA.
 - TSAL6200 / BPW85C dimensions in the models are estimates; check against the datasheets.
 - BPW85C: some distributors list it as being discontinued (TEFT4300 is a candidate).

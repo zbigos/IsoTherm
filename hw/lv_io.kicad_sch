@@ -3579,16 +3579,6 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 40.64) (xy 53.34 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4202d69c-dd81-509b-ab6e-75b90fa6c73c")
-	)
-	(wire
-		(pts
 			(xy 22.86 63.5) (xy 22.86 68.58)
 		)
 		(stroke
@@ -3696,16 +3686,6 @@
 			(type default)
 		)
 		(uuid "a170a6c4-366e-5a7b-9f4c-b50a52f78af2")
-	)
-	(wire
-		(pts
-			(xy 53.34 43.18) (xy 55.88 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a66c59c2-c1ea-583f-bc18-150ce9ab764c")
 	)
 	(wire
 		(pts
@@ -5447,83 +5427,6 @@
 			(project "IsoTherm"
 				(path "/574b381a-0653-545c-84b4-182533bbfcb2/5f60f9d9-53cd-5222-b797-437a572dcb48"
 					(reference "#PWR081")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "a7_board:+3V3")
-		(at 53.34 40.64 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8d793427-10ea-57c0-a871-2debdf080b4b")
-		(property "Reference" "#PWR076"
-			(at 53.34 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 53.34 36.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 53.34 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 53.34 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 53.34 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "25dd5cc6-0bdc-5320-918d-62bdc3822766")
-		)
-		(instances
-			(project "IsoTherm"
-				(path "/574b381a-0653-545c-84b4-182533bbfcb2/5f60f9d9-53cd-5222-b797-437a572dcb48"
-					(reference "#PWR076")
 					(unit 1)
 				)
 			)
@@ -10625,5 +10528,16 @@
 			(justify left bottom)
 		)
 		(uuid "a19fe30b-5929-4f84-94ac-10abef2033f9")
+	)
+	(global_label "DAC_LDAC"
+		(shape input)
+		(at 55.88 43.18 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "55078f29-6abc-46a3-8441-1c6574d515e4")
 	)
 )

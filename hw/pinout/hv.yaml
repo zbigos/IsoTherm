@@ -1,12 +1,15 @@
 name: IsoTherm HV side
 description: |
   U4 on the HV board as drawn in hw/hv.kicad_sch: runs on HSI, the MAX31856 on SPI1 with a GPIO chip select,
-  the optical link out on USART2 TX (through R3 into the LED) and the status LED.
+  the optical link out on USART1 TX (remapped to PB6, driving Q3), the cold-junction TMP117 on I2C1 (remapped to
+  PB8/PB9) and the status LED.
 part: STM32F103CBT6
 pins:
   tc_cs: gpio@PA4
   tc_sck: SPI1_SCK@PA5
   tc_sdo: SPI1_MISO@PA6
   tc_sdi: SPI1_MOSI@PA7
-  opt_tx: USART2_TX@PA2
+  opt_tx: USART1_TX@PB6
+  tmp_scl: I2C1_SCL@PB8
+  tmp_sda: I2C1_SDA@PB9
   led: gpio@PB0
